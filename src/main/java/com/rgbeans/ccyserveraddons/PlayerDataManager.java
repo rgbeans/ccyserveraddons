@@ -29,7 +29,7 @@ public final class PlayerDataManager {
         PlayerData data = cache.get(uuid);
         if (data == null) return;
 
-        File file = new File(plugin.getDataFolder(), "playerdata" + File.separator + uuid + ".yml");
+        File file = playerFile(plugin.getDataFolder(), uuid);
         file.getParentFile().mkdirs();
         FileConfiguration config = new YamlConfiguration();
         config.set("emc", data.emc());
@@ -65,8 +65,20 @@ public final class PlayerDataManager {
         cache.remove(uuid);
     }
 
+    static File playerFile(File dataFolder, UUID uuid) {
+        String filename = uuid + ".yml";
+        File current = new File(new File(dataFolder, "playerdata"), filename);
+        File previous = new File(new File(dataFolder.getParentFile(), "bullshitadditions"), "playerdata");
+
+        // If the server already saved this player under the new name, keep using that save.
+        if (current.exists() || !previous.isDirectory()) {
+            return current;
+        }
+        return new File(previous, filename);
+    }
+
     private PlayerData load(UUID uuid) {
-        File file = new File(plugin.getDataFolder(), "playerdata" + File.separator + uuid + ".yml");
+        File file = playerFile(plugin.getDataFolder(), uuid);
         if (!file.exists()) return new PlayerData(0);
 
         FileConfiguration config = YamlConfiguration.loadConfiguration(file);

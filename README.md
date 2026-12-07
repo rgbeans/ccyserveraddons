@@ -148,9 +148,9 @@ Craft it with an Energy Condenser in the center, Black Matter in the corners, an
 
 With the deposit inventory empty, sneak and right-click the link while holding an EMC-priced sample to set its output. The link spends the owner’s EMC to stock up to one stack at a time. Retrieve the output by hand or with a hopper pulling from below. Sneak and right-click with an empty hand to stop producing. Collect the remaining output to return to deposit mode.
 
-## Upgrading to v1.12
+## Upgrading to v1.12.1
 
-Stop the server, back up its world and plugin data, and replace the previous plugin JAR with `ccyserveraddons-1.12.jar`. Move the previous plugin data directory to `plugins/ccyserveraddons` before starting the server to retain configuration and saved data such as player EMC balances. Update any permission grants to `ccyserveraddons.*` or the corresponding individual nodes. The settings command is now `/ccyconfig`.
+Stop the server, back up its world and plugin data, and replace the previous plugin JAR with `ccyserveraddons-1.12.1.jar`. Move the previous plugin configuration and other plugin files to `plugins/ccyserveraddons`. Paper plugin v1.12.1 reads and writes the existing `playerdata` folder in its original location. If a player already has a save under `plugins/ccyserveraddons/playerdata`, that file takes precedence. Update any permission grants to `ccyserveraddons.*` or the corresponding individual nodes. The settings command is now `/ccyconfig`.
 
 Existing custom items and world data tagged with the previous namespace require a namespace migration to work with v1.12. Moving the data directory alone does not migrate those tags.
 
@@ -168,7 +168,7 @@ Helper v1.10 uses the original ProjectE and ProjectExpansion models and textures
 
 The helper checks the project's latest stable GitHub release once when Minecraft starts. If a newer helper supports your Minecraft version and installed dependencies, it verifies the download and stages it for installation when Minecraft quits. When the update notification appears, quit Minecraft completely and launch it again. Put the helper JAR in your Fabric profile's mods directory to receive automatic installs. Older helpers show a download link when joining an updated server so you can make the one-time upgrade.
 
-Build the helper with `bash gradlew -p schematic-helper build` using JDK 25. For the v1.12 release, attach `schematic-helper/build/libs/ccyserveraddons-schematic-helper-1.12.jar` alongside `build/libs/ccyserveraddons-1.12.jar`.
+Build the helper with `bash gradlew -p schematic-helper build` using JDK 25. For the v1.12.1 release, attach `schematic-helper/build/libs/ccyserveraddons-schematic-helper-1.12.jar` alongside `build/libs/ccyserveraddons-1.12.1.jar`.
 
 The helper’s alchemy assets are adapted from [ProjectE](https://github.com/SinKillerJ/ProjectE/tree/f432b0c66837759fb0731c9144dc53176b949c5d) under the [MIT license](schematic-helper/src/main/resources/LICENSE-ProjectE). Tier assets and the Power Flower model come from [ProjectExpansion](https://github.com/DonovanDMC/ProjectExpansion/tree/eccd76de193dff4df3b94f50dc8e0e001a444080) under its [MIT license](schematic-helper/src/main/resources/LICENSE-ProjectExpansion).
 

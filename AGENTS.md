@@ -5,7 +5,7 @@ PaperMC 1.21.4 plugin adding EMC transmutation, guns, custom items, and energy a
 ## Commands
 
 ```bash
-.\gradlew build            # Compile + test, JAR at build\libs\ccyserveraddons-1.12.jar
+.\gradlew build            # Compile + test, JAR at build\libs\ccyserveraddons-1.12.1.jar
 .\gradlew test             # Run all tests
 .\gradlew test --tests "com.rgbeans.ccyserveraddons.EMCEngineTest.testWoodChain"  # Single test
 .\gradlew runServer        # PaperMC 26.1.2 with 2GB RAM, plugin auto-deployed
@@ -39,10 +39,10 @@ gh pr merge <number> --merge --delete-branch
 
 # 5. Create GitHub Release with JAR
 git checkout main; git pull
-gh release create vX.Y --title "vX.Y - <summary>" --notes "<changelog>" build\libs\ccyserveraddons-1.12.jar
+gh release create vX.Y --title "vX.Y - <summary>" --notes "<changelog>" build\libs\ccyserveraddons-1.12.1.jar
 ```
 
-- **Version tags**: semantic `vX.Y` (currently targeting v1.12).
+- **Version tags**: semantic `vX.Y` or `vX.Y.Z` (currently targeting v1.12.1).
 - **Branch naming**: `feature/<description>` for features.
 - **Commit style**: single-line title, multi-line body with `-` bullets.
 
