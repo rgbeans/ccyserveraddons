@@ -8,7 +8,7 @@
         "when": "alchemical_pouch",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/alchemical_pouch"
+          "model": "ccyserveraddons:item/alchemical_pouch"
         }
       }
     ],

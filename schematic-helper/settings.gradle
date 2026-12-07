@@ -5,4 +5,4 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'bullshitadditions-schematic-helper'
+rootProject.name = 'ccyserveraddons-schematic-helper'

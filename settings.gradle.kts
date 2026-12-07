@@ -1,1 +1,1 @@
-rootProject.name = "bullshitadditions"
+rootProject.name = "ccyserveraddons"

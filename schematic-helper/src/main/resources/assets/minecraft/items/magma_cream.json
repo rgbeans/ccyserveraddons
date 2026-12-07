@@ -8,7 +8,7 @@
         "when": "philosophers_stone",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/philosophers_stone"
+          "model": "ccyserveraddons:item/philosophers_stone"
         }
       }
     ],

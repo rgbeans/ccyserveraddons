@@ -1,4 +1,4 @@
-# Bullshit Additions
+# ccyserveraddons
 
 A PaperMC plugin adding an EMC (Energy-Matter Currency) system, a transmutation table, custom weapons, items, and utilities.
 
@@ -12,7 +12,7 @@ A GUI for converting items to/from EMC. Right-click the placed table or use `/tr
 - **Right-click**: Buy 64
 - **Shift-right-click**: Burn 64 of held item for EMC
 - **Recipe**: 4 netherite ingots (corners), 4 redstone (edges), polished blackstone slab (center)
-- **Commands**: `/transmute` (permission: `bullshitadditions.transmute`, default: op), `/transmutationtable` (gives item, OP only)
+- **Commands**: `/transmute` (permission: `ccyserveraddons.transmute`, default: op), `/transmutationtable` (gives item, OP only)
 
 ### Tab List
 Your EMC is displayed at the top of the tab list. Values above 1 billion are abbreviated (e.g. `1.2e9`).
@@ -23,32 +23,32 @@ Your EMC is displayed at the top of the tab list. Values above 1 billion are abb
 Stone hoe model. Right-click to fire iron nuggets. Consumes iron nuggets from inventory or ammo box.
 - **Damage**: 5.0
 - **Recipe**: Iron nuggets in cross around iron hoe
-- **Command**: `/pistol` (permission: `bullshitadditions.pistol`, default: op)
+- **Command**: `/pistol` (permission: `ccyserveraddons.pistol`, default: op)
 
 ### Rifle
 Iron hoe model. Right-click to fire gold nuggets. Low cooldown for rapid fire.
 - **Damage**: 6.0
 - **Recipe**: Iron blocks on edges, iron ingots in corners, iron hoe in center
-- **Command**: `/rifle` (permission: `bullshitadditions.rifle`, default: op)
+- **Command**: `/rifle` (permission: `ccyserveraddons.rifle`, default: op)
 
 ### Heavy Stick
 Stick model. Hits teleport the target 2 blocks downward (into the ground for suffocation) with no knockback. Has 16 durability tracked in lore.
 - **Recipe**: 2 iron ingots stacked vertically (stick recipe shape)
-- **Command**: `/heavystick` (permission: `bullshitadditions.heavystick`, default: op)
+- **Command**: `/heavystick` (permission: `ccyserveraddons.heavystick`, default: op)
 
 ### Ammo Box
 Ender chest model. Cannot be placed. Right-click opens a 3x3 inventory that only accepts iron and gold nuggets. Guns automatically pull ammo from ammo boxes in your inventory.
 - **Recipe**: Chest (center), Bundle (top), 7 Iron Blocks everywhere else
-- **Command**: `/ammobox` (permission: `bullshitadditions.ammobox`, default: op)
+- **Command**: `/ammobox` (permission: `ccyserveraddons.ammobox`, default: op)
 
 ### Target Dummy
 Placable item that spawns an invincible armor stand with a target block head and leather armor. Hit it to see your damage dealt in the action bar. Remove it by hitting with a dirt block.
 - **Recipe**: Hay bales in cross around target block
-- **Command**: `/targetdummy` (permission: `bullshitadditions.targetdummy`, default: op)
+- **Command**: `/targetdummy` (permission: `ccyserveraddons.targetdummy`, default: op)
 
 ## Server settings
 
-Run `/bsconfig` in game as an operator. Click an option to toggle it. For numbers, left-click increases, right-click decreases, Shift changes by five steps, and Q resets the default. Changes take effect immediately and save to `config.yml`.
+Run `/ccyconfig` in game as an operator. Click an option to toggle it. For numbers, left-click increases, right-click decreases, Shift changes by five steps, and Q resets the default. Changes take effect immediately and save to `config.yml`.
 
 The menu controls the ammo scoreboard, Gravity Gun pickup of players, Herobrine sightings, minecart speed, and the EMC tab-list display.
 
@@ -148,6 +148,14 @@ Craft it with an Energy Condenser in the center, Black Matter in the corners, an
 
 With the deposit inventory empty, sneak and right-click the link while holding an EMC-priced sample to set its output. The link spends the owner’s EMC to stock up to one stack at a time. Retrieve the output by hand or with a hopper pulling from below. Sneak and right-click with an empty hand to stop producing. Collect the remaining output to return to deposit mode.
 
+## Upgrading to v1.12
+
+Stop the server, back up its world and plugin data, and replace the previous plugin JAR with `ccyserveraddons-1.12.jar`. Move the previous plugin data directory to `plugins/ccyserveraddons` before starting the server to retain configuration and saved data such as player EMC balances. Update any permission grants to `ccyserveraddons.*` or the corresponding individual nodes. The settings command is now `/ccyconfig`.
+
+Existing custom items and world data tagged with the previous namespace require a namespace migration to work with v1.12. Moving the data directory alone does not migrate those tags.
+
+Replace the previous Fabric helper JAR with `ccyserveraddons-schematic-helper-1.12.jar` while Minecraft is closed. The previous helper's auto-updater expects its original mod ID and filename, so this upgrade requires a manual install.
+
 ## Schematic Wand
 
 Craft it with an empty Klein Star Omega in the top-right slot and Breeze Rods in the center and bottom-left. Install the Fabric schematic helper alongside Fabric API, Litematica, and MaLiLib on Minecraft 26.1.2. Load and render a Litematica placement, aim at a schematic block, and right-click to copy its block state. The wand requires the helper to place or replace blocks.
@@ -160,35 +168,35 @@ Helper v1.10 uses the original ProjectE and ProjectExpansion models and textures
 
 The helper checks the project's latest stable GitHub release once when Minecraft starts. If a newer helper supports your Minecraft version and installed dependencies, it verifies the download and stages it for installation when Minecraft quits. When the update notification appears, quit Minecraft completely and launch it again. Put the helper JAR in your Fabric profile's mods directory to receive automatic installs. Older helpers show a download link when joining an updated server so you can make the one-time upgrade.
 
-Build the helper with `bash gradlew -p schematic-helper build` using JDK 25. Its JAR is in `schematic-helper/build/libs/`. For v1.10 clients to auto-update, attach `bullshitadditions-schematic-helper-1.11.jar` alongside the Paper plugin JAR when publishing `v1.11` as the latest stable GitHub release.
+Build the helper with `bash gradlew -p schematic-helper build` using JDK 25. For the v1.12 release, attach `schematic-helper/build/libs/ccyserveraddons-schematic-helper-1.12.jar` alongside `build/libs/ccyserveraddons-1.12.jar`.
 
 The helper’s alchemy assets are adapted from [ProjectE](https://github.com/SinKillerJ/ProjectE/tree/f432b0c66837759fb0731c9144dc53176b949c5d) under the [MIT license](schematic-helper/src/main/resources/LICENSE-ProjectE). Tier assets and the Power Flower model come from [ProjectExpansion](https://github.com/DonovanDMC/ProjectExpansion/tree/eccd76de193dff4df3b94f50dc8e0e001a444080) under its [MIT license](schematic-helper/src/main/resources/LICENSE-ProjectExpansion).
 
 ## Commands
 | Command | Permission | Default |
 |---|---|---|
-| `/elevator` | `bullshitadditions.elevator` | OP |
-| `/upper` | `bullshitadditions.upper` | OP |
-| `/blockplacer` | `bullshitadditions.blockplacer` | OP |
-| `/blockbreaker` | `bullshitadditions.blockbreaker` | OP |
-| `/bsconfig` | `bullshitadditions.config` | OP |
-| `/emc get` | `bullshitadditions.emc` | Everyone |
-| `/emc reload` | `bullshitadditions.emc` | OP |
-| `/emc list` | `bullshitadditions.emc` | OP |
-| `/emc listempty` | `bullshitadditions.emc` | OP |
-| `/emc set <value>` | `bullshitadditions.emc` | OP |
-| `/emc trace <material>` | `bullshitadditions.emc` | OP |
-| `/emc missingroots` | `bullshitadditions.emc` | OP |
+| `/elevator` | `ccyserveraddons.elevator` | OP |
+| `/upper` | `ccyserveraddons.upper` | OP |
+| `/blockplacer` | `ccyserveraddons.blockplacer` | OP |
+| `/blockbreaker` | `ccyserveraddons.blockbreaker` | OP |
+| `/ccyconfig` | `ccyserveraddons.config` | OP |
+| `/emc get` | `ccyserveraddons.emc` | Everyone |
+| `/emc reload` | `ccyserveraddons.emc` | OP |
+| `/emc list` | `ccyserveraddons.emc` | OP |
+| `/emc listempty` | `ccyserveraddons.emc` | OP |
+| `/emc set <value>` | `ccyserveraddons.emc` | OP |
+| `/emc trace <material>` | `ccyserveraddons.emc` | OP |
+| `/emc missingroots` | `ccyserveraddons.emc` | OP |
 | `/emc add <amount>` | OP | OP |
 | `/emc remove <amount>` | OP | OP |
-| `/transmute` | `bullshitadditions.transmute` | OP |
-| `/transmutationtable` | `bullshitadditions.transmutationtable` | OP |
-| `/recipes` | `bullshitadditions.recipes` | Everyone |
-| `/pistol`, `/ironbargun` | `bullshitadditions.pistol` | OP |
-| `/rifle` | `bullshitadditions.rifle` | OP |
-| `/heavystick` | `bullshitadditions.heavystick` | OP |
-| `/ammobox` | `bullshitadditions.ammobox` | OP |
-| `/targetdummy` | `bullshitadditions.targetdummy` | OP |
+| `/transmute` | `ccyserveraddons.transmute` | OP |
+| `/transmutationtable` | `ccyserveraddons.transmutationtable` | OP |
+| `/recipes` | `ccyserveraddons.recipes` | Everyone |
+| `/pistol`, `/ironbargun` | `ccyserveraddons.pistol` | OP |
+| `/rifle` | `ccyserveraddons.rifle` | OP |
+| `/heavystick` | `ccyserveraddons.heavystick` | OP |
+| `/ammobox` | `ccyserveraddons.ammobox` | OP |
+| `/targetdummy` | `ccyserveraddons.targetdummy` | OP |
 
 ## Ammo Scoreboard
 While holding a Pistol or Rifle, a sidebar displays live counts of iron and gold nuggets across your inventory and ammo boxes.
@@ -199,7 +207,7 @@ While holding a Pistol or Rifle, a sidebar displays live counts of iron and gold
 The paper at the bottom center sends a clickable link to the latest helper download in chat. Players without the helper also receive the link shortly after joining.
 
 ## Permissions
-All permissions work with LuckPerms. Grant all with `bullshitadditions.*`.
+All permissions work with LuckPerms. Grant all with `ccyserveraddons.*`.
 
 ## Requirements
 - PaperMC 1.21.4+

@@ -8,7 +8,7 @@
         "when": "compact_sun",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:block/projectexpansion/compact_sun"
+          "model": "ccyserveraddons:block/projectexpansion/compact_sun"
         }
       }
     ],

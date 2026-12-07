@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "bullshitadditions:item/medium_covalence_dust"
-  }
-}

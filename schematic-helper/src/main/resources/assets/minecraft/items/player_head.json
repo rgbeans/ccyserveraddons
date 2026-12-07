@@ -8,7 +8,7 @@
         "when": "transmutation_table",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/transmutation_table"
+          "model": "ccyserveraddons:item/transmutation_table"
         }
       }
     ],

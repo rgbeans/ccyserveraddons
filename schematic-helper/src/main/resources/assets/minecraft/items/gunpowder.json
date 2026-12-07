@@ -8,7 +8,7 @@
         "when": "low_covalence_dust",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/low_covalence_dust"
+          "model": "ccyserveraddons:item/low_covalence_dust"
         }
       }
     ],

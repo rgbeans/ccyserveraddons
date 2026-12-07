@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "id": "bullshitadditions_schematic_helper",
-  "version": "1.11",
-  "name": "Bullshit Additions Schematic Helper",
+  "id": "ccyserveraddons_schematic_helper",
+  "version": "1.12",
+  "name": "ccyserveraddons Schematic Helper",
   "description": "Connects the Schematic Wand on a Paper server to the client-side Litematica schematic.",
   "environment": "client",
   "entrypoints": {
-    "client": ["com.rgbeans.bullshit.schematichelper.SchematicHelper"]
+    "client": ["com.rgbeans.ccyserveraddons.schematichelper.SchematicHelper"]
   },
   "depends": {
     "fabricloader": ">=0.19.5",

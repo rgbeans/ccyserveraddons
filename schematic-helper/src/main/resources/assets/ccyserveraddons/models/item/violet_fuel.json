@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "ccyserveraddons:item/violet_fuel"
+  }
+}

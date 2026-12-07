@@ -8,7 +8,7 @@
         "when": "rosary_bead_complete",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/rosary_bead_complete"
+          "model": "ccyserveraddons:item/rosary_bead_complete"
         }
       }
     ],

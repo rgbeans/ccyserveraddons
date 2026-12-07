@@ -8,105 +8,105 @@
         "when": "alchemical_coal",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/alchemical_coal"
+          "model": "ccyserveraddons:item/alchemical_coal"
         }
       },
       {
         "when": "mobius_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/mobius_fuel"
+          "model": "ccyserveraddons:item/mobius_fuel"
         }
       },
       {
         "when": "aeternalis_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/aeternalis_fuel"
+          "model": "ccyserveraddons:item/aeternalis_fuel"
         }
       },
       {
         "when": "magenta_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/magenta_fuel"
+          "model": "ccyserveraddons:item/magenta_fuel"
         }
       },
       {
         "when": "pink_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/pink_fuel"
+          "model": "ccyserveraddons:item/pink_fuel"
         }
       },
       {
         "when": "purple_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/purple_fuel"
+          "model": "ccyserveraddons:item/purple_fuel"
         }
       },
       {
         "when": "violet_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/violet_fuel"
+          "model": "ccyserveraddons:item/violet_fuel"
         }
       },
       {
         "when": "blue_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/blue_fuel"
+          "model": "ccyserveraddons:item/blue_fuel"
         }
       },
       {
         "when": "cyan_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/cyan_fuel"
+          "model": "ccyserveraddons:item/cyan_fuel"
         }
       },
       {
         "when": "green_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/green_fuel"
+          "model": "ccyserveraddons:item/green_fuel"
         }
       },
       {
         "when": "lime_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/lime_fuel"
+          "model": "ccyserveraddons:item/lime_fuel"
         }
       },
       {
         "when": "yellow_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/yellow_fuel"
+          "model": "ccyserveraddons:item/yellow_fuel"
         }
       },
       {
         "when": "orange_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/orange_fuel"
+          "model": "ccyserveraddons:item/orange_fuel"
         }
       },
       {
         "when": "white_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/white_fuel"
+          "model": "ccyserveraddons:item/white_fuel"
         }
       },
       {
         "when": "infinite_fuel",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/infinite_fuel"
+          "model": "ccyserveraddons:item/infinite_fuel"
         }
       }
     ],

@@ -2,8 +2,8 @@ plugins {
     id 'net.fabricmc.fabric-loom' version '1.17.21'
 }
 
-version = '1.11'
-group = 'com.rgbeans.bullshit'
+version = '1.12'
+group = 'com.rgbeans.ccyserveraddons'
 
 repositories {
     mavenCentral()

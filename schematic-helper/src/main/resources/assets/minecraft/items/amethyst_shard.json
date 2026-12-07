@@ -8,56 +8,56 @@
         "when": "klein_star_ein",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_ein"
+          "model": "ccyserveraddons:item/klein_star_ein"
         }
       },
       {
         "when": "klein_star_zwei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_zwei"
+          "model": "ccyserveraddons:item/klein_star_zwei"
         }
       },
       {
         "when": "klein_star_drei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_drei"
+          "model": "ccyserveraddons:item/klein_star_drei"
         }
       },
       {
         "when": "klein_star_vier",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_vier"
+          "model": "ccyserveraddons:item/klein_star_vier"
         }
       },
       {
         "when": "klein_star_sphere",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_sphere"
+          "model": "ccyserveraddons:item/klein_star_sphere"
         }
       },
       {
         "when": "klein_star_omega",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_omega"
+          "model": "ccyserveraddons:item/klein_star_omega"
         }
       },
       {
         "when": "star_charger",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/star_charger"
+          "model": "ccyserveraddons:item/star_charger"
         }
       },
       {
         "when": "magnum_star_ein",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_ein",
+          "model": "ccyserveraddons:item/klein_star_ein",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -70,7 +70,7 @@
         "when": "magnum_star_zwei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_zwei",
+          "model": "ccyserveraddons:item/klein_star_zwei",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -83,7 +83,7 @@
         "when": "magnum_star_drei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_drei",
+          "model": "ccyserveraddons:item/klein_star_drei",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -96,7 +96,7 @@
         "when": "magnum_star_vier",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_vier",
+          "model": "ccyserveraddons:item/klein_star_vier",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -109,7 +109,7 @@
         "when": "magnum_star_sphere",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_sphere",
+          "model": "ccyserveraddons:item/klein_star_sphere",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -122,7 +122,7 @@
         "when": "magnum_star_omega",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_omega",
+          "model": "ccyserveraddons:item/klein_star_omega",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -135,7 +135,7 @@
         "when": "colossal_star_ein",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_ein",
+          "model": "ccyserveraddons:item/klein_star_ein",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -148,7 +148,7 @@
         "when": "colossal_star_zwei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_zwei",
+          "model": "ccyserveraddons:item/klein_star_zwei",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -161,7 +161,7 @@
         "when": "colossal_star_drei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_drei",
+          "model": "ccyserveraddons:item/klein_star_drei",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -174,7 +174,7 @@
         "when": "colossal_star_vier",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_vier",
+          "model": "ccyserveraddons:item/klein_star_vier",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -187,7 +187,7 @@
         "when": "colossal_star_sphere",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_sphere",
+          "model": "ccyserveraddons:item/klein_star_sphere",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -200,7 +200,7 @@
         "when": "colossal_star_omega",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/klein_star_omega",
+          "model": "ccyserveraddons:item/klein_star_omega",
           "tints": [
             {
               "type": "minecraft:constant",
@@ -213,42 +213,42 @@
         "when": "gargantuan_star_ein",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/gargantuan_star_ein"
+          "model": "ccyserveraddons:item/gargantuan_star_ein"
         }
       },
       {
         "when": "gargantuan_star_zwei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/gargantuan_star_zwei"
+          "model": "ccyserveraddons:item/gargantuan_star_zwei"
         }
       },
       {
         "when": "gargantuan_star_drei",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/gargantuan_star_drei"
+          "model": "ccyserveraddons:item/gargantuan_star_drei"
         }
       },
       {
         "when": "gargantuan_star_vier",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/gargantuan_star_vier"
+          "model": "ccyserveraddons:item/gargantuan_star_vier"
         }
       },
       {
         "when": "gargantuan_star_sphere",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/gargantuan_star_sphere"
+          "model": "ccyserveraddons:item/gargantuan_star_sphere"
         }
       },
       {
         "when": "gargantuan_star_omega",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/gargantuan_star_omega"
+          "model": "ccyserveraddons:item/gargantuan_star_omega"
         }
       }
     ],

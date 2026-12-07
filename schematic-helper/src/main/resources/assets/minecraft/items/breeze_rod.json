@@ -8,7 +8,7 @@
         "when": "schematic_wand",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/schematic_wand"
+          "model": "ccyserveraddons:item/schematic_wand"
         }
       }
     ],

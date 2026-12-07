@@ -8,7 +8,7 @@
         "when": "final_star_shard",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/final_star_shard"
+          "model": "ccyserveraddons:item/final_star_shard"
         }
       }
     ],

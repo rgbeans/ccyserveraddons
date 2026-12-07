@@ -8,7 +8,7 @@
         "when": "rosary",
         "model": {
           "type": "minecraft:model",
-          "model": "bullshitadditions:item/rosary"
+          "model": "ccyserveraddons:item/rosary"
         }
       }
     ],

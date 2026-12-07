@@ -1,9 +1,9 @@
-name: bullshitadditions
+name: ccyserveraddons
 version: '${version}'
 
-main: com.rgbeans.bullshit.bullshitadditions.Bullshitadditions
-bootstrapper: com.rgbeans.bullshit.bullshitadditions.BullshitadditionsBootstrap
-paperPluginLoader: com.rgbeans.bullshit.bullshitadditions.BullshitadditionsLoader
+main: com.rgbeans.ccyserveraddons.CcyServerAddons
+bootstrapper: com.rgbeans.ccyserveraddons.CcyServerAddonsBootstrap
+paperPluginLoader: com.rgbeans.ccyserveraddons.CcyServerAddonsLoader
 api-version: '26.1.2'
 load: POSTWORLD
 
@@ -11,155 +11,155 @@ commands:
   elevator:
     description: Gives you an Elevator
     usage: /elevator
-    permission: bullshitadditions.elevator
+    permission: ccyserveraddons.elevator
   upper:
     description: Gives you an Upper
     usage: /upper
-    permission: bullshitadditions.upper
+    permission: ccyserveraddons.upper
   blockplacer:
     description: Gives you a Block Placer
     usage: /blockplacer
-    permission: bullshitadditions.blockplacer
+    permission: ccyserveraddons.blockplacer
   blockbreaker:
     description: Gives you a Block Breaker
     usage: /blockbreaker
-    permission: bullshitadditions.blockbreaker
-  bsconfig:
-    description: Opens the Bullshit Additions settings menu
-    usage: /bsconfig
-    permission: bullshitadditions.config
+    permission: ccyserveraddons.blockbreaker
+  ccyconfig:
+    description: Opens the ccyserveraddons settings menu
+    usage: /ccyconfig
+    permission: ccyserveraddons.config
   ironbargun:
     description: Gives you a Pistol
     usage: /ironbargun
-    permission: bullshitadditions.pistol
+    permission: ccyserveraddons.pistol
     permission-message: You do not have permission.
   pistol:
     description: Gives you a Pistol
     usage: /pistol
-    permission: bullshitadditions.pistol
+    permission: ccyserveraddons.pistol
     permission-message: You do not have permission.
   targetdummy:
     description: Gives you a Target Dummy item
     usage: /targetdummy
-    permission: bullshitadditions.targetdummy
+    permission: ccyserveraddons.targetdummy
     permission-message: You do not have permission.
   heavystick:
     description: Gives you a Heavy Stick
     usage: /heavystick
-    permission: bullshitadditions.heavystick
+    permission: ccyserveraddons.heavystick
     permission-message: You do not have permission.
   ammobox:
     description: Gives you an Ammo Box
     usage: /ammobox
-    permission: bullshitadditions.ammobox
+    permission: ccyserveraddons.ammobox
     permission-message: You do not have permission.
   rifle:
     description: Gives you a Rifle
     usage: /rifle
-    permission: bullshitadditions.rifle
+    permission: ccyserveraddons.rifle
     permission-message: You do not have permission.
   myblicky:
     description: Gives you my blicky
     usage: /myblicky
-    permission: bullshitadditions.myblicky
+    permission: ccyserveraddons.myblicky
     permission-message: You do not have permission.
   gravitygun:
     description: Gives you a Gravity Gun
     usage: /gravitygun
-    permission: bullshitadditions.gravitygun
+    permission: ccyserveraddons.gravitygun
     permission-message: You do not have permission.
   minecartspeed:
     description: View or set the max minecart speed
     usage: /minecartspeed [1-100]
-    permission: bullshitadditions.minecartspeed
+    permission: ccyserveraddons.minecartspeed
     permission-message: You do not have permission.
   transmute:
     description: Opens the Transmutation Table GUI
     usage: /transmute
-    permission: bullshitadditions.transmute
+    permission: ccyserveraddons.transmute
     permission-message: You do not have permission.
   transmutationtable:
     description: Gives you a Transmutation Table item
     usage: /transmutationtable
-    permission: bullshitadditions.transmutationtable
+    permission: ccyserveraddons.transmutationtable
     permission-message: You do not have permission.
   emc:
     description: Shows your EMC or reloads EMC values
     usage: /emc [reload]
-    permission: bullshitadditions.emc
+    permission: ccyserveraddons.emc
     permission-message: You do not have permission.
   recipes:
     description: Opens a GUI showing custom recipes
     usage: /recipes
-    permission: bullshitadditions.recipes
+    permission: ccyserveraddons.recipes
     permission-message: You do not have permission.
   energycondenser:
     description: Gives you an Energy Condenser item
     usage: /energycondenser
-    permission: bullshitadditions.energycondenser
+    permission: ccyserveraddons.energycondenser
     permission-message: You do not have permission.
   blackmatter:
     aliases: [graymatter]
     description: Gives you a Black Matter item
     usage: /blackmatter
-    permission: bullshitadditions.graymatter
+    permission: ccyserveraddons.graymatter
     permission-message: You do not have permission.
 
 permissions:
-  bullshitadditions.elevator:
+  ccyserveraddons.elevator:
     description: Allows giving yourself an Elevator
     default: op
-  bullshitadditions.upper:
+  ccyserveraddons.upper:
     description: Allows spawning an Upper
     default: op
-  bullshitadditions.blockplacer:
+  ccyserveraddons.blockplacer:
     description: Allows spawning a Block Placer
     default: op
-  bullshitadditions.blockbreaker:
+  ccyserveraddons.blockbreaker:
     description: Allows spawning a Block Breaker
     default: op
-  bullshitadditions.config:
-    description: Allows editing Bullshit Additions settings
+  ccyserveraddons.config:
+    description: Allows editing ccyserveraddons settings
     default: op
-  bullshitadditions.recipes:
+  ccyserveraddons.recipes:
     description: Allows viewing custom recipes
     default: true
-  bullshitadditions.pistol:
+  ccyserveraddons.pistol:
     description: Allows spawning a Pistol
     default: op
-  bullshitadditions.targetdummy:
+  ccyserveraddons.targetdummy:
     description: Allows spawning a Target Dummy
     default: op
-  bullshitadditions.heavystick:
+  ccyserveraddons.heavystick:
     description: Allows spawning a Heavy Stick
     default: op
-  bullshitadditions.ammobox:
+  ccyserveraddons.ammobox:
     description: Allows spawning an Ammo Box
     default: op
-  bullshitadditions.rifle:
+  ccyserveraddons.rifle:
     description: Allows spawning a Rifle
     default: op
-  bullshitadditions.myblicky:
+  ccyserveraddons.myblicky:
     description: Allows spawning my blicky
     default: op
-  bullshitadditions.gravitygun:
+  ccyserveraddons.gravitygun:
     description: Allows spawning a Gravity Gun
     default: op
-  bullshitadditions.minecartspeed:
+  ccyserveraddons.minecartspeed:
     description: Allows viewing and setting the max minecart speed
     default: op
-  bullshitadditions.transmute:
+  ccyserveraddons.transmute:
     description: Allows opening the Transmutation Table GUI
     default: op
-  bullshitadditions.transmutationtable:
+  ccyserveraddons.transmutationtable:
     description: Allows spawning a Transmutation Table item
     default: op
-  bullshitadditions.emc:
+  ccyserveraddons.emc:
     description: Allows checking EMC balance and reloading EMC values
     default: true
-  bullshitadditions.energycondenser:
+  ccyserveraddons.energycondenser:
     description: Allows spawning an Energy Condenser item
     default: op
-  bullshitadditions.graymatter:
+  ccyserveraddons.graymatter:
     description: Allows spawning a Black Matter item
     default: op

@@ -1,0 +1,7 @@
+{
+	"parent": "ccyserveraddons:block/projectexpansion/power_flower/base",
+	"textures": {
+		"collector": "ccyserveraddons:block/projectexpansion/collector/pink",
+		"relay": "ccyserveraddons:block/projectexpansion/relay/pink"
+	}
+}
